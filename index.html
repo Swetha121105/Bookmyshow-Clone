@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>bookmyshow</title>
+        <link rel="stylesheet" href="index.css">
+    </head>
+<body>
+<nav class="nav_bar">
+    <div class="left">
+      <img src="C:\Users\swetha\OneDrive\Desktop\BMS\images\bms1.jpeg" alt="BMS Logo">
+    
+    </div>
+    <div class="right">
+      <button>Sign In</button>
+    </div>
+  </nav>
+
+  
+  <nav class="sec_nav">
+    <div class="a-left">
+      <a href="javascript:void(0)" id="moviesLink">Movies</a>
+     
+      <a href="javascript:void(0)" id="myListLink">My List</a>
+    </div>
+  </nav>
+
+    <div id="myListContainer" class="my-list " style= "color: rgb(203, 191, 191);">
+    <h2>My List</h2>
+    <ul id="myList"></ul>
+  </div>
+
+    <div class="main">
+    <img src="C:\Users\swetha\OneDrive\Desktop\BMS\images\BMS_Thumbnail-1.jpg" width="100%">
+  </div>
+
+    <div class="container"  id="recommended-movies">
+    <h2>RECOMMENDED MOVIES</h2>
+    <div class="cards">
+      <img src="C:\Users\swetha\OneDrive\Desktop\BMS\images\leo.jpg" alt="LEO" class="movie-card"
+           data-title="LEO" data-likes="2M likes" data-rating="9.7"   
+           data-description="LEO is an action-packed thriller starring..."
+           data-date="2025-09-30"
+           data-time="7:00 PM">
+      <img src="C:\Users\swetha\OneDrive\Desktop\BMS\images\hit.jpg" alt="HIT" class="movie-card"
+           data-title="HIT" data-likes="7.9 votes" data-rating="9.1k"  
+           data-description="HIT is a suspense crime drama about..."
+           data-date="2025-09-30"
+           data-time="4:00 PM">
+      <img src="C:\Users\swetha\OneDrive\Desktop\BMS\images\court.jpg" alt="COURT" class="movie-card"
+           data-title="COURT" data-likes="9.1 votes" data-rating="9k" 
+           data-description="COURT is critically acclaimed..."
+           data-date="2025-09-30"
+           data-time="12:00 PM">
+      <img src="C:\Users\swetha\OneDrive\Desktop\BMS\images\soorarai potru.jpg" alt="SOORARAI POTRU" class="movie-card"
+           data-title="SOORARAI POTRU" data-likes="44.5k likes" data-rating="8.5" 
+           data-description="SOORARAI POTRU tells the inspiring story of..."
+           data-date="2025-10-01"
+           data-time="7:00 PM">
+      <img src="C:\Users\swetha\OneDrive\Desktop\BMS\images\vaathi.jpg" alt="VAATHI" class="movie-card"
+           data-title="VAATHI" data-likes="7.3 votes" data-rating="6.9k  " 
+           data-description="VAATHI is a musical drama about..."
+           data-date="2025-10-01"
+           data-time="4:00 PM">
+      <img src="C:\Users\swetha\OneDrive\Desktop\BMS\images\syran.jpg" alt="SYRAN" class="movie-card"
+           data-title="SYRAN" data-likes="8.4 votes" data-rating="7.4k" 
+           data-description="SYRAN is a thriller story..."
+           data-date="2025-10-01"
+           data-time="12:00 PM">
+       <img src="C:\Users\swetha\OneDrive\Desktop\BMS\images\rakkayie.jpg" alt="RAKKAYIE" class="movie-card"
+           data-title="RAKKAYIE" data-likes="7.6 votes" data-rating="5.4k" 
+           data-description="RAKKAYIE is a story about ..."
+           data-date="2025-10-02"
+           data-time="7:00 PM">
+      <img src="C:\Users\swetha\OneDrive\Desktop\BMS\images\aaryan.jpg" alt="AARYAN" class="movie-card"
+           data-title="AARYAN" data-likes="5.4 votes" data-rating="3.7k" 
+           data-description="AARYAN is a crime thriller story about ..."
+           data-date="2025-10-02"
+           data-time="4:00 PM">
+      <img src="C:\Users\swetha\OneDrive\Desktop\BMS\images\life.jpg" alt="THUG LIFE" class="movie-card"
+           data-title="THUG LIFE" data-likes="5.9 votes" data-rating="6.6k" 
+           data-description="THUG LIFE is a ganster action drama ..."
+           data-date="2025-10-02"
+           data-time="12:00 PM">
+      <img src="C:\Users\swetha\OneDrive\Desktop\BMS\images\joe.jpg" alt="JOE" class="movie-card"
+           data-title="JOE" data-likes="4.3 votes" data-rating="5.7k" 
+           data-description="JOE is about a love story ..."
+           data-date="2025-10-03"
+           data-time="7:00 AM">
+       <img src="C:\Users\swetha\OneDrive\Desktop\BMS\images\akilan.jpg" alt="AKILAN" class="movie-card"
+           data-title="AKILAN" data-likes="7.4 votes" data-rating="4.9k" 
+           data-description="AKILAN is an thriller action movie ..."
+           data-date="2025-10-04"
+           data-time="12:00 PM">
+      <img src="C:\Users\swetha\OneDrive\Desktop\BMS\images\rudran.jpg" alt="RUDRAN" class="movie-card"
+           data-title="RUDRAN" data-likes=4.7" votes" data-rating="5.9k" 
+           data-description="THUG LIFE is a ganster action drama ..."
+           data-date="2025-10-05"
+           data-time="10:00 AM">
+           
+           
+    </div>
+  </div>
+
+  
+  <div id="movieModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2 id="modalTitle"></h2>
+      <p id="modalDescription"></p>
+      <p><strong>Likes/Votes:</strong> <span id="modalLikes"></span></p>
+      <p><strong>Rating:</strong> <span id="modalRating"></span></p>
+      <p><strong>Date:</strong> <span id="modalDate"></span></p>
+      <p><strong>Time:</strong> <span id="modalTime"></span></p>
+       
+
+
+      <button id="bookNowBtn">Book Now</button>
+    </div>
+  </div>
+
+
+  <br>
+  
+    <div class="cont">
+    <h1>Seat Selection</h1>
+    <p class="lead">Click to select seats. Reserved seats cannot be selected. Price per seat: <strong id="price-label">₹ 150</strong></p>
+
+    <div class="screen">SCREEN</div>
+
+        <div id="seat-area" class="seats" aria-label="Seat selection grid">
+      <div class="seat" data-seat="A1" data-price="150">A1</div>
+      <div class="seat" data-seat="A2" data-price="150">A2</div>
+      <div class="seat reserved" data-seat="A3" data-price="150">A3</div>
+      <div class="seat" data-seat="A4" data-price="150">A4</div>
+      <div class="seat" data-seat="A5" data-price="150">A5</div>
+      <div class="seat" data-seat="A6" data-price="150">A6</div>
+      <div class="seat" data-seat="A7" data-price="150">A7</div>
+      <div class="seat reserved" data-seat="A8" data-price="150">A8</div>
+      <div class="seat" data-seat="A9" data-price="150">A9</div>
+      <div class="seat" data-seat="A10" data-price="150">A10</div>
+
+      
+      <div class="seat" data-seat="B1" data-price="150">B1</div>
+      <div class="seat reserved" data-seat="B2" data-price="150">B2</div>
+      <div class="seat" data-seat="B3" data-price="150">B3</div>
+      <div class="seat" data-seat="B4" data-price="150">B4</div>
+      <div class="seat" data-seat="B5" data-price="150">B5</div>
+      <div class="seat" data-seat="B6" data-price="150">B6</div>
+      <div class="seat" data-seat="B7" data-price="150">B7</div>
+      <div class="seat" data-seat="B8" data-price="150">B8</div>
+      <div class="seat reserved" data-seat="B9" data-price="150">B9</div>
+      <div class="seat" data-seat="B10" data-price="150">B10</div>
+
+      <div class="seat" data-seat="C1" data-price="150">C1</div>
+      <div class="seat" data-seat="C2" data-price="150">C2</div>
+      <div class="seat" data-seat="C3" data-price="150">C3</div>
+      <div class="seat reserved" data-seat="C4" data-price="150">C4</div>
+      <div class="seat" data-seat="C5" data-price="150">C5</div>
+      <div class="seat" data-seat="C6" data-price="150">C6</div>
+      <div class="seat" data-seat="C7" data-price="150">C7</div>
+      <div class="seat reserved" data-seat="C8" data-price="150">C8</div>
+      <div class="seat" data-seat="C9" data-price="150">C9</div>
+      <div class="seat" data-seat="C10" data-price="150">C10</div>
+
+     
+      <div class="seat reserved" data-seat="D1" data-price="150">D1</div>
+      <div class="seat" data-seat="D2" data-price="150">D2</div>
+      <div class="seat" data-seat="D3" data-price="150">D3</div>
+      <div class="seat" data-seat="D4" data-price="150">D4</div>
+      <div class="seat" data-seat="D5" data-price="150">D5</div>
+      <div class="seat" data-seat="D6" data-price="150">D6</div>
+      <div class="seat reserved" data-seat="D7" data-price="150">D7</div>
+      <div class="seat" data-seat="D8" data-price="150">D8</div>
+      <div class="seat" data-seat="D9" data-price="150">D9</div>
+      <div class="seat" data-seat="D10" data-price="150">D10</div>
+
+      
+      <div class="seat" data-seat="E1" data-price="150">E1</div>
+      <div class="seat" data-seat="E2" data-price="150">E2</div>
+      <div class="seat" data-seat="E3" data-price="150">E3</div>
+      <div class="seat" data-seat="E4" data-price="150">E4</div>
+      <div class="seat reserved" data-seat="E5" data-price="150">E5</div>
+      <div class="seat reserved" data-seat="E6" data-price="150">E6</div>
+      <div class="seat" data-seat="E7" data-price="150">E7</div>
+      <div class="seat" data-seat="E8" data-price="150">E8</div>
+      <div class="seat" data-seat="E9" data-price="150">E9</div>
+      <div class="seat" data-seat="E10" data-price="150">E10</div>
+
+    
+      
+      <div class="seat" data-seat="F1" data-price="150">F1</div>
+      <div class="seat" data-seat="F2" data-price="150">F2</div>
+      <div class="seat" data-seat="F3" data-price="150">F3</div>
+      <div class="seat" data-seat="F4" data-price="150">F4</div>
+      <div class="seat" data-seat="F5" data-price="150">F5</div>
+      <div class="seat" data-seat="F6" data-price="150">F6</div>
+      <div class="seat" data-seat="F7" data-price="150">F7</div>
+      <div class="seat" data-seat="F8" data-price="150">F8</div>
+      <div class="seat reserved" data-seat="F9" data-price="150">F9</div>
+      <div class="seat" data-seat="F10" data-price="150">F10</div>
+    </div>
+
+    <div class="legend">
+      <div class="item"><span class="box available"></span> Available</div>
+      <div class="item"><span class="box selected"></span> Selected</div>
+      <div class="item"><span class="box reserved"></span> Reserved</div>
+    </div>
+
+    <div class="info">
+      <div class="left">
+        Selected seats: <span id="selected-seats">0</span>
+        &nbsp; • &nbsp;
+        Seat names: <span id="seat-names">—</span>
+      </div>
+      <div class="right">Total: <span id="total">₹ 0</span></div>
+    </div>
+    
+  <div id="snacks">
+    <h3>Choose Your Snacks</h3>
+    <label><input type="checkbox" value="Popcorn"> Popcorn - ₹150</label>
+    <label><input type="checkbox" value="Coke"> Coke - ₹100</label>
+    <label><input type="checkbox" value="Nachos"> Nachos - ₹120</label>
+    <label><input type="checkbox" value="Pepsi"> Pepsi - ₹90</label>
+    <label><input type="checkbox" value="Burger"> Burger - ₹200</label>
+
+    
+ 
+    <div style="margin-top:14px; text-align:right;">
+      <button id="confirm" style="padding:10px 14px; border-radius:8px; background:var(--accent-2); color:#fff; border:none; font-weight:600; cursor:pointer;">
+        Confirm
+      </button>
+    </div>
+     </div>
+    <div id="toast" class="toast"></div>
+    
+  </div>
+
+
+
+  <div class="conditions">
+  <h2>Confirm Your Booking</h2>
+
+<div id="notificationToast"></div>
+
+  <div class="terms">
+    <p>
+      By booking a ticket, you agree to the following Terms & Conditions:
+      <br><br>
+      1. Tickets once booked cannot be transferred to another show. <br> 
+      2. Cancellations and refunds are subject to organizer policies. <br> 
+      3. Age restrictions apply to certain shows. Entry will be denied if proof of age is not provided.  <br>
+      4. Complimentary offers (like snacks or drinks) are subject to availability.  <br>
+      5. The management reserves the right to deny entry under misconduct or rule violations. <br> 
+      6. Users must arrive at least 15 minutes before the show starts.  <br>
+      7. Any disputes will be subject to jurisdiction of local courts.  <br>
+    </p>
+  </div>
+
+  <label style="background-color: rgb(14, 13, 13); color: rgb(245, 241, 241);">
+    <input type="checkbox" id="agreeCheckbox" "> I accept the Terms & Conditions
+  </label>
+
+  <button id="bookBtn" style="background-color: rgb(152, 215, 112);color: black; cursor: pointer;">Confirm Booking</button>
+</div>
+
+  
+    <div class="footer">
+      <p>© 2025 BookMyShow Clone | All Rights Reserved</p>
+  <div class="social-icons">
+    <a href="https://www.facebook.com" target="_blank">
+      <i class="fab fa-facebook"></i>
+    </a>
+    <a href="https://www.instagram.com" target="_blank">
+      <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://www.twitter.com" target="_blank">
+      <i class="fab fa-twitter"></i>
+    </a>
+  </div>
+    </div>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script src="script.js"></script>
+    </body>
+</html>    
+
+
+
+
